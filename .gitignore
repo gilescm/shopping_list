@@ -6,3 +6,9 @@
 
 # Exceptions.
 !test_*.json
+
+# Virtual environment gubins
+.venv/
+
+# Generated files
+shopping_list.egg-info/

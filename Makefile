@@ -12,8 +12,8 @@ DEFAULT_CONFIG_VALUES=-t *.json -s "Shopping List"
 # Make a list in a default location, using any available JSON file as the token and assuming the name of the shopping
 # list.
 list:
-	${ENTRY_SCRIPT_PATH} -g test.txt ${DEFAULT_CONFIG_VALUES}
+	${ENTRY_SCRIPT_PATH} ${DEFAULT_CONFIG_VALUES} generate test.txt
 
 # Start recommendation, using any available JSON file as the token and assuming the name of the shopping list.
 recommend:
-	${ENTRY_SCRIPT_PATH} -r ${DEFAULT_CONFIG_VALUES}
+	${ENTRY_SCRIPT_PATH} ${DEFAULT_CONFIG_VALUES} recommend
